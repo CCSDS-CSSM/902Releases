@@ -4,8 +4,8 @@
 					 xmlns:xmi="http://www.omg.org/XMI"
    					 xsi:schemaLocation="urn:ccsds:schema:cssm 902x09r01-SMURF.xsd">
  			 
-	<srvMgtUtilReqHeader originatingOrganization="DLR"
-						 generationTime="2025-224T22:14:00.000Z"
+	<srvMgtUtilReqHeader originatingOrganization="ESOC"
+						 generationTime="2024-350T22:14:00.000Z"
 						 version="1"
 						 utilizationReqStatus="TEST"
 						 purpose="This may be used to describe the purpose of the request."
@@ -13,10 +13,10 @@
 						 securityClassification="Unclassified"/>
 
 	<deleteSrvPkg requestID="Request-123460"
-	              serviceReqRef="CubeL-Service-Request-0001"
-                  spaceUserNode="CUL"
-                  servicePackageRef="CUL-Service-Request-0001-Service-Package-0001"
+	              serviceReqRef="XMM-Service-Request-0001"
+                  spaceUserNode="XMM"
+                  servicePackageRef="XMM-Service-Request-0001-Service-Package-0001"
                   comment="This may be used to provide a comment about the service package request."
-                  serviceAgreementRef="CubeL_ServiceAgreement_Issue1Rev5"/>
+                  serviceAgreementRef="XMM_ServiceAgreement_Issue1Rev5"/>
 	
 </srvMgtUtilReq>

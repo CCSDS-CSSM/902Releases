@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<xsd:schema xmlns="urn:ccsds:schema:cssm" 
+			xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
+			targetNamespace="urn:ccsds:schema:cssm" 
+			elementFormDefault="qualified" 
+			attributeFormDefault="unqualified" >
+	<xsd:include schemaLocation="902x13m01TC1-AED.xsd"/>
+
+	<xsd:element name="configurationProfile" type="ExtendedParameterType" substitutionGroup="abstractParameter"/>
+
+</xsd:schema>

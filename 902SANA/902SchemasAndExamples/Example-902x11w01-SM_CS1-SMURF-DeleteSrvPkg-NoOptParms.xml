@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<srvMgtUtilReq xmlns="urn:ccsds:schema:cssm"
+					 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+					 xmlns:xmi="http://www.omg.org/XMI"
+   					 xsi:schemaLocation="urn:ccsds:schema:cssm 902x09r01-SMURF.xsd">
+ 			 
+	<srvMgtUtilReqHeader originatingOrganization="ESOC"
+						 generationTime="2024-350T22:14:00.000Z"
+						 utilizationReqStatus="TEST"/>
+
+	<deleteSrvPkg requestID="Request-123460"
+	              serviceReqRef="XMM-Service-Request-0001"
+                  spaceUserNode="XMM"
+                  servicePackageRef="XMM-Service-Request-0001-Service-Package-0001"/>
+	
+</srvMgtUtilReq>

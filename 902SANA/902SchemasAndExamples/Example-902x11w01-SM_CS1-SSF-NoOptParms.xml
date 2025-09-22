@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simpleSchedule xmlns="urn:ccsds:schema:cssm:1.0.0"
+					 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+					 xmlns:xmi="http://www.omg.org/XMI"
+					 xsi:schemaLocation="urn:ccsds:schema:cssm:1.0.0 902x01b1TC1-SmplSchd.xsd">
+	<simpleScheduleHeader originatingOrganization="ESOC"
+					      generationTime="2024-350T21:33:00.000Z"
+						  status="TEST"
+						  inclusionType="OVERLAP_INCLUSION"
+						  version="1"
+						  startTime="2025-010T00:00:00Z"
+						  endTime="2025-011T16:00:00Z" />
+	<scheduledPackage scheduledPackageId="SSF-XMM--Pgk-12543"
+					  user="ESOC">
+		<servicePackageXRef serviceAgreementRef="XMM_ServiceAgreement_Issue1Rev5"
+							servicePackageRef="XMM-Service-Request-0001-Service-Package-0001"/>
+		<scheduledActivity scheduledActivityId="SSF-XMM-Act-94532"
+						   activityStatus="COMMITTED"
+						   siteRef="New Norcia"
+						   apertureRef="NNO2"
+						   beginningOfTrack="2025-010T00:00:00Z"
+						   endOfTrack="2025-011T16:00:00Z">
+        	<serviceInfo serviceType="TELEMETRY"
+	         			 frequencyBand="X-DS" />
+        	<serviceInfo serviceType="TELECOMMAND"
+	         			 frequencyBand="X-DS" />
+		</scheduledActivity>
+   </scheduledPackage>
+
+</simpleSchedule>

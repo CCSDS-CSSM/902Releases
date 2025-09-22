@@ -4,23 +4,23 @@
 				  xmlns:xmi="http://www.omg.org/XMI"
    				  xsi:schemaLocation="urn:ccsds:schema:cssm 902x04r01-SPDF.xsd">
  			 
-	<servicePkgHeader originatingOrganization="DLR"
-					  generationTime="2025-224T21:33:00.000Z"
+	<servicePkgHeader originatingOrganization="ESOC"
+					  generationTime="2024-350T21:33:00.000Z"
 					  version="1"
  					  servicePkgUsage="INTERFACE-TEST"
          			  purpose="This may be used to describe the purpose of the request."
 					  description="This may be used to provide a description of the request."
 					  securityClassification="Unclassified"/>
 
-	<servicePkgBody spaceUserNode="CUL"
-					serviceReqRef="CubeL-Service-Request-0001">
-					<servicePkg servicePackageID="CubeL-Service-Request-0001-Service-Package-0001"
-								beginningOfTrack="2026-010T00:00:00Z"
-								endOfTrack="2026-010T00:10:00Z"
+	<servicePkgBody spaceUserNode="XMM"
+					serviceReqRef="XMM-Service-Request-0001">
+					<servicePkg servicePackageID="XMM-Service-Request-0001-Service-Package-0001"
+								beginningOfTrack="2025-010T00:00:00Z"
+								endOfTrack="2025-011T16:00:00Z"
 								servicePackageStatus="Scheduled">
-    	                    	<apertureReference siteRef="Almaria" apertureRef="FOG1"/>
-	                        	<onlineSrvPkgType1>
-        	                	   <onlineSrvPkgType1Details configurationProfileRef="Cubel_DTN_ConfigProfile_for_Almaria">
+    	                    	<apertureReference siteRef="New Norcia" apertureRef="NNO2"/>
+	                        	<onlineSrvPkgType1 eventSequenceRef="XMM_Event_Sequence_for_New_Norcia">
+        	                	   <onlineSrvPkgType1Details configurationProfileRef="XMM_Config_Profile_for_New_Norcia">
                     	    	   </onlineSrvPkgType1Details>
 	                        	</onlineSrvPkgType1>
 					</servicePkg>

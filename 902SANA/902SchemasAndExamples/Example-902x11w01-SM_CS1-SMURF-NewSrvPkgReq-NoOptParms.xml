@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<srvMgtUtilReq xmlns="urn:ccsds:schema:cssm"
+					 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+					 xmlns:xmi="http://www.omg.org/XMI"
+   					 xsi:schemaLocation="urn:ccsds:schema:cssm 902x09r01-SMURF.xsd">
+ 			 
+	<srvMgtUtilReqHeader originatingOrganization="ESOC"
+						 generationTime="2024-350T21:13:00.000Z"
+						 utilizationReqStatus="TEST"/>
+
+	<newOnlineSrvPkgReq requestID="Request-123456"
+	                    serviceReqID="XMM-Service-Request-0001"
+                        spaceUserNode="XMM">
+                        <onlineSrvPkgType1 >
+                           <onlineSrvPkgType1Details configurationProfileRef="XMM_Config_Profile_for_New_Norcia">
+                           </onlineSrvPkgType1Details>
+                        </onlineSrvPkgType1>
+                        <apertureSelection>
+                        	<apertureReference siteRef="New Norcia"/>
+                        </apertureSelection>
+						<basicPass preferredStartTime="2025-010T00:00:00Z" preferredDuration="144000"/>
+ 	</newOnlineSrvPkgReq>
+	
+</srvMgtUtilReq>

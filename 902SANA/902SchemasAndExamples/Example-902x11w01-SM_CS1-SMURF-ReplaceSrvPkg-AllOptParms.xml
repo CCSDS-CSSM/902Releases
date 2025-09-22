@@ -4,8 +4,8 @@
 					 xmlns:xmi="http://www.omg.org/XMI"
    					 xsi:schemaLocation="urn:ccsds:schema:cssm 902x09r01-SMURF.xsd">
  			 
-	<srvMgtUtilReqHeader originatingOrganization="DLR"
-						 generationTime="2025-224T22:13:00.000Z"
+	<srvMgtUtilReqHeader originatingOrganization="ESOC"
+						 generationTime="2024-350T22:13:00.000Z"
 						 version="1"
 						 utilizationReqStatus="TEST"
 						 purpose="This may be used to describe the purpose of the request."
@@ -13,15 +13,15 @@
 						 securityClassification="Unclassified"/>
 
 	<replaceSrvPkg requestID="Request-123459"
-	               serviceReqRef="CubeL-Service-Request-0001"
-                   spaceUserNode="CUL"
-                   servicePackageRef="CubeL-Service-Request-0001-Service-Package-0001"
+	               serviceReqRef="XMM-Service-Request-0001"
+                   spaceUserNode="XMM"
+                   servicePackageRef="XMM-Service-Request-0001-Service-Package-0001"
                    comment="This may be used to provide a comment about the service package request."
-                   serviceAgreementRef="CubeL_ServiceAgreement_Issue1Rev5"
-                   newBeginningOfTrack="2026-009T23:59:30Z"
-                   newEndOfTrack="2026-010T00:09:30Z">
-                   <onlineSrvPkgType1>
-                      <onlineSrvPkgType1Details configurationProfileRef="New_Cubel_DTN_ConfigProfile_for_Almaria">
+                   serviceAgreementRef="XMM_ServiceAgreement_Issue1Rev5"
+                   newBeginningOfTrack="2025-010T00:10:00Z"
+                   newEndOfTrack="2025-011T15:50:00Z">
+                   <onlineSrvPkgType1 eventSequenceRef="XMM_Event_Sequence_for_New_Norcia">
+                      <onlineSrvPkgType1Details configurationProfileRef="New-XMM_Config_Profile_for_New_Norcia">
                       </onlineSrvPkgType1Details>
                    </onlineSrvPkgType1>
  	</replaceSrvPkg>
