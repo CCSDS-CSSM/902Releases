@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simpleSchedule xmlns="urn:ccsds:schema:cssm:1.0.0"
+					 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+					 xmlns:xmi="http://www.omg.org/XMI"
+					 xmlns:ems="http://esa.egos.ems"
+					 xsi:schemaLocation="urn:ccsds:schema:cssm:1.0.0 902x01b1TC1-SmplSchd.xsd http://esa.egos.ems EmsExternal.xsd">
+	<simpleScheduleHeader originatingOrganization="ESOC"
+						  generationTime="2024-350T21:33:00.000Z"
+						  status="TEST"
+						  inclusionType="OVERLAP_INCLUSION"
+						  version="1"
+						  startTime="2025-009T23:50:00Z"
+						  endTime="2025-011T16:10:00Z"
+         			      purpose="This may be used to describe the purpose of the request."
+					      description="This may be used to provide a description of the request.">
+	   <booleanParameter name="additionalBooleanExample" value="true"/>
+	</simpleScheduleHeader>
+	<scheduledPackage scheduledPackageId="SSF-XMM--Pgk-12543"
+					  user="ESOC"
+                      comment="This may be used to provide a comment about the service package request."
+                      originatingRequestId="XMM-Service-Request-0001">
+		<servicePackageXRef serviceAgreementRef="XMM_ServiceAgreement_Issue1Rev5"
+							servicePackageRef="XMM-Service-Request-0001-Service-Package-0001"/>
+		<extendedParameter name="configurationProfiles-example_of_an_additional_xsd-any_parameter">
+		   <ems:configuration_profile	default="true"
+										requirement="TM_requirement"
+										service="telemetryReception">
+				<configuration_profile_name xmlns="">default_setup</configuration_profile_name>
+				<parameter xmlns="" identifier="Throw_event" type="enum">NO</parameter>
+		   </ems:configuration_profile>		
+		</extendedParameter>                      
+		<scheduledActivity scheduledActivityId="SSF-XMM-Act-94532"
+						   activityStatus="COMMITTED"
+						   siteRef="New Norcia"
+						   apertureRef="NNO2"
+						   beginningOfActivity="2025-009T23:50:00Z"
+						   beginningOfTrack="2025-010T00:00:00Z"
+						   endOfTrack="2025-011T16:00:00Z"
+						   endOfActivity="2025-011T16:10:00Z"
+						   orbitNumber="9630">
+        	<serviceInfo serviceType="TELEMETRY"
+	         			 frequencyBand="X-DS" />
+        	<serviceInfo serviceType="TELECOMMAND"
+	         			 frequencyBand="X-DS" >
+	           <floatParameter name="additionalFloatExample" value="1.23456"/>
+	        </serviceInfo>
+	        <intParameter name="additionalIntExample" value="0123"/>
+		</scheduledActivity>
+   </scheduledPackage>
+
+   <scheduledPkgAssn associationId = "Association_TEST-SC1_Schedule_Package_001_and_TEST-SC2_Schedule_Package_001"
+					 associationKind = "MSPA"
+					 comment = "MSPA pass on New Norcia for TEST-SC1 and TEST-SC2" >
+       <scheduledPackageIdRef ref="SSF-XMM--Pgk-12543" />
+	   <externalSchedPkgIdRef ref="This_is_an_example_of_a_reference_to_an_external_Scheduled_Package_i.e._One_that_is_not_contained_in_the_same_XML_file" />
+	   <stringParameter name="addtionalStringExample" value="This is an example of an addtional string parameter in a schedule package..."/>
+    </scheduledPkgAssn>
+
+</simpleSchedule>

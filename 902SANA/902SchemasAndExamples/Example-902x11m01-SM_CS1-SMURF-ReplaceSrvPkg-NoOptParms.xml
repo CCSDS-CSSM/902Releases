@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<srvMgtUtilReq xmlns="urn:ccsds:schema:cssm"
+					 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+					 xmlns:xmi="http://www.omg.org/XMI"
+   					 xsi:schemaLocation="urn:ccsds:schema:cssm 902x09b01-SMURF.xsd">
+ 			 
+	<srvMgtUtilReqHeader originatingOrganization="ESOC"
+						 generationTime="2024-350T22:13:00.000Z"
+						 utilizationReqStatus="TEST"/>
+
+	<replaceSrvPkg requestID="Request-123459"
+	               serviceReqRef="XMM-Service-Request-0001"
+                   spaceUserNode="XMM"
+                   servicePackageRef="XMM-Service-Request-0001-Service-Package-0001">
+                   <onlineSrvPkgType1>
+                      <onlineSrvPkgType1Details configurationProfileRef="New-XMM_Config_Profile_for_New_Norcia">
+                      </onlineSrvPkgType1Details>
+                   </onlineSrvPkgType1>
+ 	</replaceSrvPkg>
+	
+</srvMgtUtilReq>
